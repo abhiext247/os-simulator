@@ -56,7 +56,7 @@ You need to have [Node.js](https://nodejs.org/) (version 16 or higher) and npm i
 
 1.  **Clone the repository:**
     ```sh
-    git clone [https://github.com/abhiextra247/your-repo-name.git](https://github.com/abhiextra247/your-repo-name.git)
+    git clone [https://github.com/abhiextra247/os-simulator.git](https://github.com/abhiext247/os-simulator.git)
     ```
 2.  **Navigate to the project directory:**
     ```sh

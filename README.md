@@ -60,7 +60,7 @@ You need to have [Node.js](https://nodejs.org/) (version 16 or higher) and npm i
     ```
 2.  **Navigate to the project directory:**
     ```sh
-    cd your-repo-name
+    cd os-simulator
     ```
 3.  **Install NPM packages:**
     ```sh

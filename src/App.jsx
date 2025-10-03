@@ -15,7 +15,10 @@ function App() {
     <div className="min-h-screen bg-[#121212] text-white font-sans">
       <nav className="bg-[#2d234a] shadow-lg">
         <div className="container mx-auto px-2 flex justify-between items-center h-16 ">
+          <div className='flex justify-center items-center gap-3'>
+          <img src="/logo1.png" alt="" className='w-12 rounded-full' />
           <NavLink to="/" className="text-2xl font-bold">Page Replacement Algorithms</NavLink>
+          </div>
           <div className="flex items-center gap-4">
             <NavLink to="/simulator" className={navLinkClasses}>Simulator</NavLink>
             <NavLink to="/algorithms" className={navLinkClasses}>Algorithms</NavLink>

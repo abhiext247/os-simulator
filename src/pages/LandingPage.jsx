@@ -87,7 +87,7 @@ const LandingPage = () => {
 
           {/* Algorithm Cards Grid */}
           {/* We map over the algorithms array to render each card dynamically. */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-16 grid-flow-col">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
             {algorithms.map((algo) => (
               <AlgorithmCard key={algo.abbr} abbreviation={algo.abbr} fullName={algo.name} />
             ))}

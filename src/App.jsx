@@ -19,9 +19,13 @@ function App() {
           <img src="/logo1.png" alt="" className='w-12 rounded-full' />
           <NavLink to="/" className="text-2xl font-bold">Page Replacement Algorithms</NavLink>
           </div>
-          <div className="flex items-center gap-4">
+          {/* <div className="flex items-center gap-4">
             <NavLink to="/simulator" className={navLinkClasses}>Simulator</NavLink>
             <NavLink to="/algorithms" className={navLinkClasses}>Algorithms</NavLink>
+          </div> */}
+          <div className="flex items-center gap-4">
+            <NavLink to="/simulator" className={classChangesforMain}>Simulator</NavLink>
+            <NavLink to="/algorithms" className={classChangesforMain}>Algorithms</NavLink>
           </div>
         </div>
       </nav>

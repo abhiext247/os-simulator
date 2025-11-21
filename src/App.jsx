@@ -23,6 +23,10 @@ function App() {
             <NavLink to="/simulator" className={navLinkClasses}>Simulator</NavLink>
             <NavLink to="/algorithms" className={navLinkClasses}>Algorithms</NavLink>
           </div> */}
+          <div className="flex items-center gap-4">
+            <NavLink to="/simulator" className={newClassCss}>Simulator</NavLink>
+            <NavLink to="/algorithms" className={newClassCss}>Algorithms</NavLink>
+          </div>
         </div>
       </nav>
       <main>

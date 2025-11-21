@@ -27,6 +27,7 @@ function App() {
       </nav>
       <main>
         <Routes>
+          {/* here we have made routes for multipage application */}
           <Route path="/" element={<LandingPage />} />
           <Route path="/algorithms" element={<AlgorithmsPage />} />
           <Route path="/simulator" element={<SimulatorPage />} />
